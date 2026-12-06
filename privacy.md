@@ -6,7 +6,7 @@ permalink: /privacy/
 
 # Can Do privacy policy
 
-Last updated: 25 November 2026
+Last updated: 6 December 2026
 
 Can Do is an application (app) for planning routes and recording runs. You can use
 the app without an account.
@@ -131,7 +131,9 @@ Germany. Mapbox processes data in the United States and other countries.
 AWS serves terrain downloads. Their service providers may also process
 information outside Australia. Garmin activities are received and held by
 our hosting provider, Cloudflare, until Can Do collects them. Cloudflare
-may process them outside Australia. See [PostHog's privacy information](https://posthog.com/docs/privacy).
+may process them outside Australia. Expo, which delivers app updates to
+beta testers, may process update requests in the United States and other
+countries. See [PostHog's privacy information](https://posthog.com/docs/privacy).
 
 ### TestFlight users
 
@@ -139,6 +141,13 @@ Apple collects TestFlight crash logs and usage information and shares them
 with us. Feedback you submit is also shared with us and may include your
 name, email and screenshots. We use it to improve Can Do. See
 [TestFlight and privacy](https://www.apple.com/legal/privacy/data/en/test-flight/).
+
+TestFlight versions of Can Do use Expo to get app updates. When the app
+opens, it asks Expo for an update. Expo receives your IP address, your
+phone's operating system, the app version and update channel, and a random
+token that counts how many phones received an update. Expo does not receive
+your runs, routes, location, health data or Garmin data. See
+[Expo's privacy policy](https://expo.dev/privacy).
 
 ### Exporting and sharing
 
@@ -160,6 +169,8 @@ does not automatically delete information already sent to PostHog.
 Mapbox normally retains IP addresses for 30 days, with exceptions for
 investigations; other retention periods depend on purpose.
 AWS request handling is governed by its privacy notice.
+Expo keeps update request information for as long as it needs it to
+deliver and count updates, under its privacy policy.
 Garmin activities that we delete can remain in Cloudflare's recovery copy
 for up to 30 days.
 
