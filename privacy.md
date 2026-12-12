@@ -80,11 +80,11 @@ precise location. We do not receive activities that you recorded before
 you connected.
 
 **How we handle it.** We hold each activity only until Can Do on your
-iPhone collects it, then we delete it from our systems. If Can Do does not
+phone collects it, then we delete it from our systems. If Can Do does not
 collect an activity within 30 days, we delete it. While you are connected,
 we keep the connection details that Garmin gives us and the IDs of
 activities already delivered, so that each activity comes to Can Do only
-once. After Can Do collects an activity, it is stored on your iPhone with
+once. After Can Do collects an activity, it is stored on your phone with
 your other runs. Heart rate is health information. We use it only to show
 it to you in Can Do.
 
@@ -101,10 +101,10 @@ Connect.
 **Disconnecting and deletion.** You can disconnect in Settings › Garmin
 Connect, or remove Can Do's access in your Garmin Connect account. When
 you do, we stop receiving your activities and delete the activities we
-hold for you and your connection details. Runs already on your iPhone stay
+hold for you and your connection details. Runs already on your phone stay
 there until you delete them. You can delete them one at a time, or all
 together when you disconnect. Deleting a run in Can Do does not delete it
-from Garmin Connect. If you no longer have your iPhone, remove Can Do's
+from Garmin Connect. If you no longer have your phone, remove Can Do's
 access in Garmin Connect, and we delete what we hold for you.
 
 ## Analytics and crash reports
