@@ -181,7 +181,7 @@ support, we receive its contents. **Share it only with people you trust.**
 
 Recorded runs remain on your phone while you keep the app and its data.
 Deleting the app removes local app data, but does not necessarily remove
-the Keychain install ID, exported files or data held by service providers.
+the install ID on iPhone, exported files or data held by service providers.
 Cached map pictures expire after 30 days and can be made again.
 
 Analytics events and related information may remain in PostHog for a year or
