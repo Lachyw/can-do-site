@@ -6,7 +6,7 @@ permalink: /privacy/
 
 # Can Do privacy policy
 
-Last updated: 6 December 2026
+Last updated: 12 December 2026
 
 Can Do is an application (app) for planning routes and recording runs. You can use
 the app without an account.
@@ -17,10 +17,10 @@ Privacy contact: [candoappsupport@gmail.com](mailto:candoappsupport@gmail.com).
 
 ## Your runs and routes
 
-Can Do stores recorded GPS points, step readings, barometer readings, run
-times and run history on your phone. It also stores your planned routes
-and preferences there. The run recording directory is excluded from the
-phone's backup. Can Do has no account service or cloud run sync.
+Can Do stores recorded GPS points, step readings, air pressure readings,
+run times and run history on your phone. It also stores your planned
+routes and preferences there. Can Do keeps your recorded runs out of
+phone backups. Can Do has no account service or cloud run sync.
 
 Some information about your runs leaves your phone: the app sends run totals (such as the total distance moved) to our analytics service, and map services receive information about places
 you view or plan routes through, as explained below.
@@ -29,11 +29,16 @@ you view or plan routes through, as explained below.
 
 With your permission, Can Do uses location to centre the map and record a
 run. Location recording continues during a run, including pauses, with the
-app in the background or the phone locked. Motion & Fitness access supports
-step readings, auto-pause and elevation features.
+app in the background or the phone locked.
 
-You can change these permissions in iPhone Settings. Some features will not
-work without them. These permissions are separate from analytics collection.
+Motion & Fitness on iPhone, or Physical activity on Android, lets Can Do
+count your steps during a run. Can Do also uses your phone's air pressure
+sensor, if it has one, to measure climb. These readings stay on your phone
+with your run.
+
+You can change these permissions in your phone's Settings. Some features
+will not work without them. These permissions are separate from analytics
+collection.
 
 ## Maps and elevation
 
@@ -44,6 +49,22 @@ Mapbox receives connection information, including your IP address, and may recei
 For planned elevation, Can Do downloads parts of public Copernicus terrain files hosted on Amazon Web Services (AWS). AWS receives your IP address and requests for the relevant terrain area. Your recorded run is not uploaded to AWS.
 
 See [Mapbox's privacy policy](https://www.mapbox.com/legal/privacy) and [AWS's privacy notice](https://aws.amazon.com/privacy/).
+
+## Apple Health and Health Connect
+
+If you allow it, Can Do adds a copy of each saved run to Apple Health on
+iPhone or Health Connect on Android. The copy has the run's times and
+distance, and its route (precise locations and times) if you allow routes.
+On iPhone it can also include your climb. Can Do only adds runs. It does
+not read your health data.
+
+Can Do adds the copy on your phone. It does not send it to our servers or
+our analytics service. Our analytics service learns only which access you
+allowed and whether each copy was added successfully.
+
+You can turn off this access in Apple Health or Health Connect at any
+time. Deleting a run in Can Do does not delete the copy: delete it in
+Apple Health or Health Connect.
 
 ## If you connect Garmin Connect
 
@@ -98,8 +119,9 @@ We use PostHog to understand app use and find problems. It receives:
 
 **Can Do excludes recorded GPS traces and route coordinates from the product analytics it sends to PostHog.**
 
-The install ID is stored in the iPhone Keychain. It may survive deleting and
-reinstalling the app. Uninstalling does not delete data already sent to PostHog.
+Can Do stores the install ID in secure storage on your phone. On iPhone,
+it can stay after you delete and reinstall the app. Uninstalling does not
+delete data already sent to PostHog.
 
 Can Do is configured to remove coordinate and access-token text from
 JavaScript analytics and error events. Native crash reports follow a
