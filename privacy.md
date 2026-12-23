@@ -19,8 +19,9 @@ Privacy contact: [candoappsupport@gmail.com](mailto:candoappsupport@gmail.com).
 
 Can Do stores recorded GPS points, step readings, air pressure readings,
 run times and run history on your phone. It also stores your planned
-routes and preferences there. Can Do keeps your recorded runs out of
-phone backups. Can Do has no account service or cloud run sync.
+routes and preferences there, and your weight and calorie estimates if
+you use active calories. Can Do keeps your recorded runs, weight and
+calorie estimates out of phone backups. Can Do has no account service or cloud run sync.
 
 Some information about your runs leaves your phone: the app sends run totals (such as the total distance moved) to our analytics service, and map services receive information about places
 you view or plan routes through, as explained below.
@@ -55,16 +56,45 @@ See [Mapbox's privacy policy](https://www.mapbox.com/legal/privacy) and [AWS's p
 If you allow it, Can Do adds a copy of each saved run to Apple Health on
 iPhone or Health Connect on Android. The copy has the run's times and
 distance, and its route (precise locations and times) if you allow routes.
-On iPhone it can also include your climb. Can Do only adds runs. It does
-not read your health data.
+On iPhone it can also include your climb. Can Do does not add your weight
+or calories. If you choose, Can Do reads your latest body weight (see
+Weight and active calories). It reads no other health data.
 
 Can Do adds the copy on your phone. It does not send it to our servers or
 our analytics service. Our analytics service learns only which access you
-allowed and whether each copy was added successfully.
+allowed, whether each copy was added successfully and the grouped weight
+information listed in Weight and active calories.
 
 You can turn off this access in Apple Health or Health Connect at any
 time. Deleting a run in Can Do does not delete the copy: delete it in
 Apple Health or Health Connect.
+
+## Weight and active calories
+
+Active calories are optional. If you use them, you type your weight, or
+Can Do reads your latest body weight from Apple Health or Health Connect.
+Can Do stores your weight, its source and its date on your phone. Each
+run also keeps the weight used and its calorie estimate.
+
+Your weight, calorie estimates and the date of a health weight stay on
+your phone. Can Do does not send them to our servers, our analytics
+service, crash reports or other third parties. They are not on share
+cards, in run files you export or in the copy of a run added to Apple
+Health or Health Connect. Session replay masks them.
+
+Our analytics service receives only grouped information: whether you set a
+weight, whether calories show, the weight source and unit, whether you
+changed a run's weight up or down, and roughly by how much, and how old a
+health weight was. On Android, it also learns whether you allowed weight
+access. For each estimate, it receives measures that do not use your weight and cannot be
+used to reverse-engineer your weight, such as calories per kilogram per
+kilometre.
+
+You can hide calories at any time; saved data stays. You can change or
+clear the weight for one run. If you clear your weight in Settings, new
+runs get no estimate. Past runs keep theirs unless you also choose to
+delete them. Deleting a run deletes its weight and estimate. You can turn
+off weight access in Apple Health or Health Connect.
 
 ## If you connect Garmin Connect
 
@@ -114,6 +144,7 @@ We use PostHog to understand app use and find problems. It receives:
 - A random install ID, event times and app, device, operating system and build information. The ID is randomly assigned and groups activity from the same installation.
 - Interactions such as opening screens, planning routes, changing settings and starting, saving or discarding runs.
 - Fitness totals, including run distance, duration, elevation and pace measurements, plus run counts and weekly totals. Discarding a run does not prevent its totals from being sent as analytics.
+- If you use active calories, grouped weight and estimate information, never your weight or calories (see Weight and active calories).
 - Performance and diagnostic information, such as response times, battery levels and errors.
 - Crash reports, when "Help improve Can Do" is on (see Session replay and crash reports).
 
@@ -135,8 +166,8 @@ keep client IP addresses out of stored events and not derive a location from the
 Session replay and crash reports are on unless you turn them off. You can turn
 them off with "Help improve Can Do" on the first screen of the app. When replay
 is on, PostHog records app interactions, which lets us review how you use the app
-and how the app behaved. The main map, run map pictures and text inputs are masked
-in replays. Other visible information can be recorded, including run dates,
+and how the app behaved. The main map, run map pictures, text inputs, weight and
+calories are masked in replays. Other visible information can be recorded, including run dates,
 distances, times, paces, elevation charts and summaries. Replay does not record
 microphone audio or the camera. Network request and console log recording are
 disabled.
